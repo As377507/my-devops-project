@@ -1,0 +1,18 @@
+1. What is a DevOps Engineer?
+A DevOps engineer is a professional where they fill the gap between software development (Dev) and IT operations (Ops). They focus on automating and streamlining the software delivery process, including continuous integration, continuous deployment (CI/CD), infrastructure as code, monitoring, and collaboration between teams. 
+Their goal is to improve efficiency, reduce errors, and accelerate software releases.
+
+2. Git
+What is Git:
+Git is a distributed version control system (VCS) that tracks changes in source code during software development. It allows multiple developers to work on the same project simultaneously without overwriting each other's work. 
+
+Uses:
+1. We use git for Version Control which helps to Tracks changes to files over time, enabling rollback to previous versions.
+2. It helps for Collaboration like anyone can add, modify the code via branch. Each developer has its own git branch which is finally added to the main branch. In this way we allow any size of teams to work on features independently and combine changes.
+3. we can use as a Backup and Recovery where we whatever push our code into git it stores perfectly if something happen to the main branch then we restore all files we restore after it is corrupted & we can clone that repositories then restored it.
+4. We can Integrate with Tool like GitHub, GitLab, and CI/CD pipelines for automated workflows.
+5. Each developer has a full copy of the repository, enabling offline work and decentralized collaboration.
+What Problems It Solves:
+1. Conflict Resolution: It Prevents "merge conflicts" by managing concurrent edits and providing tools to resolve them.
+2. Data Loss Prevention: It Eliminates the risk of losing code due to accidental deletions or overwrites, as every change is logged.
+3. Scalability Issues: It Handles large projects with many contributors by distributing the repository.
